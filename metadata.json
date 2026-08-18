@@ -1,0 +1,9 @@
+{
+  "name": "SandGuard Pro: Construction Quality Analyzer",
+  "description": "A professional-grade application for civil engineers to analyze construction sand quality using NPK sensor data, pH levels, and visual grain analysis compliant with IS 383 & IS 456 standards.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}
